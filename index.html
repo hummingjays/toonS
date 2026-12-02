@@ -827,25 +827,25 @@
 
     /**
      * ============================================================================
-     * toonS — MULTI-CHANNEL CARTOON & MOVIE TV SIMULATOR (36 SHOWS + 5 MOVIE CH)
+     * toonS — MULTI-CHANNEL CARTOON & MOVIE TV SIMULATOR (48 SHOWS + 7 MOVIE CH)
      * ============================================================================
      */
     const DEFAULT_CHANNELS = [
       { id: 'ch-101', number: 101, name: 'Bluey', year: '2018', rating: 'TV-Y', color: '#173753', url: 'https://archive.org/details/bluey-in-4K', desc: 'Six-year-old Blue Heeler pup Bluey turns everyday family life into limitless, imaginative adventures.' },
-      { id: 'ch-102', number: 102, name: 'Barbie Dreamhouse Adventures', year: '2018', rating: 'TV-Y', color: '#3f1933', url: 'https://archive.org/details/barbie-dreamhouse-adventures-complete', desc: 'Barbie, her sisters, and friends embark on fun-filled Malibu adventures.' },
-      { id: 'ch-103', number: 103, name: 'Mickey Mouse Clubhouse', year: '2006', rating: 'TV-Y', color: '#3b181e', url: 'https://archive.org/details/s-1-e-16-24m-plutos-best', desc: 'Mickey, Minnie, Donald, Daisy, Goofy, and Pluto solve playful puzzles at the Clubhouse.' },
-      { id: 'ch-104', number: 104, name: 'Sofia the First', year: '2013', rating: 'TV-Y', color: '#2b1b47', url: 'https://archive.org/details/s-1-e-22-floating-palace', desc: 'Young Sofia adjusts to royal life in Enchancia while discovering the magic of her amulet.' },
-      { id: 'ch-105', number: 105, name: "Ben and Holly's Little Kingdom", year: '2009', rating: 'TV-Y', color: '#193829', url: 'https://archive.org/details/ben-and-hollys-little-kingdom-epds', desc: 'Fairy Princess Holly and her best friend Ben Elf explore a magical miniature kingdom.' },
-      { id: 'ch-106', number: 106, name: 'Peppa Pig', year: '2004', rating: 'TV-Y', color: '#3d1c2e', url: 'https://archive.org/details/peppa-pig-police-car_202602', desc: 'Peppa, George, Mummy Pig, and Daddy Pig share heartwarming everyday family fun.' },
-      { id: 'ch-107', number: 107, name: 'LEGO Friends', year: '2012', rating: 'TV-Y7', color: '#2b1e46', url: 'https://archive.org/details/legofriends2012', desc: 'Olivia, Mia, Andrea, Stephanie, and Emma team up for adventures in Heartlake City.' },
-      { id: 'ch-108', number: 108, name: 'Hilda', year: '2018', rating: 'TV-Y7', color: '#183344', url: 'https://archive.org/details/hilda-season-complete-episodes', desc: 'Fearless blue-haired explorer Hilda journeys from a wilderness full of trolls to bustling Trolberg.' },
-      { id: 'ch-109', number: 109, name: "Stranger Things: Tales from '85", year: '2026', rating: 'TV-PG', color: '#36161d', url: 'https://archive.org/details/stranger.-things.-tales.from.-85.', desc: 'Animated mysteries and supernatural chills unfold in Hawkins during the winter of 1985.' },
-      { id: 'ch-110', number: 110, name: 'Action Pack', year: '2022', rating: 'TV-Y', color: '#182f4d', url: 'https://archive.org/details/action-pack_20260526', desc: 'Heroic kids at the Action Academy use their super-powered hearts and teamwork to save Hope Springs.' },
-      { id: 'ch-111', number: 111, name: 'PJ Masks: Power Heroes', year: '2023', rating: 'TV-Y', color: '#14294a', url: 'https://archive.org/details/pj-masks-power-heroes-complete-series', desc: 'Catboy, Owlette, Gekko, and new night-time allies unite to stop nighttime villains.' },
-      { id: 'ch-112', number: 112, name: 'Garfield and Friends', year: '1988', rating: 'TV-G', color: '#3d2514', url: 'https://archive.org/details/garfield-s-01-e-09-the-binky-show-keeping-cool-dont-move', desc: 'Lasagna-loving cat Garfield, Odie, Jon, and Orson’s Farm gang bring classic Saturday morning laughs.' },
-      { id: 'ch-113', number: 113, name: 'Jackie Chan Adventures', year: '2000', rating: 'TV-Y7', color: '#382416', url: 'https://archive.org/details/jackie-chan-adventures_202609', desc: 'Archaeologist Jackie Chan, Jade, and Uncle hunt down magical talismans across the globe.' },
-      { id: 'ch-114', number: 114, name: 'The Magic School Bus', year: '1994', rating: 'TV-Y', color: '#382d12', url: 'https://archive.org/details/the-magic-school-bus-1994-PBS', desc: 'Ms. Frizzle takes her class on wild, shrinking, and space-faring science field trips.' },
-      { id: 'ch-115', number: 115, name: 'Vida the Vet: Ask Vida!', year: '2023', rating: 'TV-Y', color: '#173832', url: 'https://archive.org/details/vida-the-vet-ask-vida-full-series', desc: 'Ten-year-old animal doctor Vida cares for woodland creatures in Sweetwood.' },
+      { id: 'ch-102', number: 102, name: 'Vida the Vet', year: '2023', rating: 'TV-Y', color: '#173832', url: 'https://archive.org/details/vida-the-vet-the-complete-first-season-amazon-rip', desc: 'Ten-year-old animal doctor Vida cares for woodland creatures in Sweetwood.' },
+      { id: 'ch-103', number: 103, name: 'Action Pack', year: '2022', rating: 'TV-Y', color: '#182f4d', url: 'https://archive.org/details/action-pack_20260526', desc: 'Heroic kids at the Action Academy use their super-powered hearts and teamwork to save Hope Springs.' },
+      { id: 'ch-104', number: 104, name: 'PJ Masks: Power Heroes', year: '2023', rating: 'TV-Y', color: '#14294a', url: 'https://archive.org/details/pj-masks-power-heroes-complete-series', desc: 'Catboy, Owlette, Gekko, and new night-time allies unite to stop nighttime villains.' },
+      { id: 'ch-105', number: 105, name: 'Barbie Dreamhouse Adventures', year: '2018', rating: 'TV-Y', color: '#3f1933', url: 'https://archive.org/details/barbie-dreamhouse-adventures-complete', desc: 'Barbie, her sisters, and friends embark on fun-filled Malibu adventures.' },
+      { id: 'ch-106', number: 106, name: 'Mickey Mouse Clubhouse', year: '2006', rating: 'TV-Y', color: '#3b181e', url: 'https://archive.org/details/s-1-e-16-24m-plutos-best', desc: 'Mickey, Minnie, Donald, Daisy, Goofy, and Pluto solve playful puzzles at the Clubhouse.' },
+      { id: 'ch-107', number: 107, name: 'Sofia the First', year: '2013', rating: 'TV-Y', color: '#2b1b47', url: 'https://archive.org/details/s-1-e-22-floating-palace', desc: 'Young Sofia adjusts to royal life in Enchancia while discovering the magic of her amulet.' },
+      { id: 'ch-108', number: 108, name: "Ben and Holly's Little Kingdom", year: '2009', rating: 'TV-Y', color: '#193829', url: 'https://archive.org/details/ben-and-hollys-little-kingdom-epds', desc: 'Fairy Princess Holly and her best friend Ben Elf explore a magical miniature kingdom.' },
+      { id: 'ch-109', number: 109, name: 'Peppa Pig', year: '2004', rating: 'TV-Y', color: '#3d1c2e', url: 'https://archive.org/details/peppa-pig-police-car_202602', desc: 'Peppa, George, Mummy Pig, and Daddy Pig share heartwarming everyday family fun.' },
+      { id: 'ch-110', number: 110, name: 'LEGO Friends', year: '2012', rating: 'TV-Y7', color: '#2b1e46', url: 'https://archive.org/details/legofriends2012', desc: 'Olivia, Mia, Andrea, Stephanie, and Emma team up for adventures in Heartlake City.' },
+      { id: 'ch-111', number: 111, name: 'Hilda', year: '2018', rating: 'TV-Y7', color: '#183344', url: 'https://archive.org/details/hilda-season-complete-episodes', desc: 'Fearless blue-haired explorer Hilda journeys from a wilderness full of trolls to bustling Trolberg.' },
+      { id: 'ch-112', number: 112, name: "Stranger Things: Tales from '85", year: '2026', rating: 'TV-PG', color: '#36161d', url: 'https://archive.org/details/stranger.-things.-tales.from.-85.', desc: 'Animated mysteries and supernatural chills unfold in Hawkins during the winter of 1985.' },
+      { id: 'ch-113', number: 113, name: 'Garfield and Friends', year: '1988', rating: 'TV-G', color: '#3d2514', url: 'https://archive.org/details/garfield-s-01-e-09-the-binky-show-keeping-cool-dont-move', desc: 'Lasagna-loving cat Garfield, Odie, Jon, and Orson’s Farm gang bring classic Saturday morning laughs.' },
+      { id: 'ch-114', number: 114, name: 'Jackie Chan Adventures', year: '2000', rating: 'TV-Y7', color: '#382416', url: 'https://archive.org/details/jackie-chan-adventures_202609', desc: 'Archaeologist Jackie Chan, Jade, and Uncle hunt down magical talismans across the globe.' },
+      { id: 'ch-115', number: 115, name: 'The Magic School Bus', year: '1994', rating: 'TV-Y', color: '#382d12', url: 'https://archive.org/details/the-magic-school-bus-1994-PBS', desc: 'Ms. Frizzle takes her class on wild, shrinking, and space-faring science field trips.' },
       { id: 'ch-116', number: 116, name: "Dexter's Laboratory", year: '1995', rating: 'TV-G', color: '#1e3a2f', url: 'https://archive.org/details/dexters-laboratory_202507', desc: 'Boy genius Dexter invents wild contraptions in his secret laboratory while keeping his sister Dee Dee out.' },
       { id: 'ch-117', number: 117, name: 'The Complete CN Shows', year: '1990s', rating: 'TV-G', color: '#1b273d', url: 'https://archive.org/details/dexters-laboratory-s-01-e-01c-tv-super-pals', desc: 'Classic Cartoon Network anthology block packed with iconic 90s shorts and episodes.' },
       { id: 'ch-118', number: 118, name: 'Cartoon Network Scoobtober', year: '2022', rating: 'TV-G', color: '#2b1d3d', url: 'https://archive.org/details/001.-what-a-night-for-a-knight', desc: 'Spooky mystery marathons starring Scooby-Doo and the Mystery Inc. gang.' },
@@ -867,17 +867,30 @@
       { id: 'ch-134', number: 134, name: 'Dora the Explorer', year: '2000', rating: 'TV-Y', color: '#361b34', url: 'https://archive.org/details/dora-the-explorer-season-8-episode-02-puppies-galore', desc: 'Dora, Boots, Backpack, and Map set out on interactive bilingual quests.' },
       { id: 'ch-135', number: 135, name: 'Littlest Pet Shop', year: '2012', rating: 'TV-Y', color: '#2f1c3d', url: 'https://archive.org/details/littlestpetshop2012fullseriesreupload', desc: 'Blythe Baxter discovers she can talk to the quirky pets inside Downtown City’s Littlest Pet Shop.' },
       { id: 'ch-136', number: 136, name: 'She-Ra and the Princesses of Power', year: '2018', rating: 'TV-Y7', color: '#2b1e48', url: 'https://archive.org/details/she-ra-and-the-princesses-of-power-s1', desc: 'Adora wields the Sword of Protection to unite the Princess Alliance across Etheria.' },
-      { id: 'ch-201', number: 201, name: 'Disney Movies 1', year: 'Classic-Present', rating: 'G / PG', isMovieChannel: true, color: '#16284c', url: 'https://archive.org/details/disney_202105', desc: '24/7 Walt Disney Animation Studios feature presentation.' },
-      { id: 'ch-202', number: 202, name: 'Disney Movies 2', year: 'Classic-Present', rating: 'G / PG', isMovieChannel: true, color: '#1a2e54', url: 'https://archive.org/details/disney_202105', desc: '24/7 Walt Disney Animation Studios feature presentation.' },
-      { id: 'ch-203', number: 203, name: 'Disney Movies 3', year: 'Classic-Present', rating: 'G / PG', isMovieChannel: true, color: '#1e345c', url: 'https://archive.org/details/disney_202105', desc: '24/7 Walt Disney Animation Studios feature presentation.' },
-      { id: 'ch-204', number: 204, name: 'Disney Movies 4', year: 'Classic-Present', rating: 'G / PG', isMovieChannel: true, color: '#223a64', url: 'https://archive.org/details/disney_202105', desc: '24/7 Walt Disney Animation Studios feature presentation.' },
-      { id: 'ch-205', number: 205, name: 'Disney Movies 5', year: 'Classic-Present', rating: 'G / PG', isMovieChannel: true, color: '#26406c', url: 'https://archive.org/details/disney_202105', desc: '24/7 Walt Disney Animation Studios feature presentation.' },
-      { id: 'ch-206', number: 206, name: 'KPop Demon Hunters', year: '2025', rating: 'PG', isKpopChannel: true, color: '#3b153c', url: 'https://archive.org/details/kpop-demon-hunters-2025-1080p-nf-web-dl-dd5.1-atmos-h264-play-web-sub-viet', desc: '24/7 non-stop loop of KPop Demon Hunters (2025).' }
+      { id: 'ch-137', number: 137, name: 'DuckTales', year: '1987', rating: 'TV-G', color: '#18324d', url: 'https://archive.org/details/80s-ducktales-collections', desc: 'Scrooge McDuck, Huey, Dewey, and Louie embark on globe-trotting treasure hunts from Duckburg.' },
+      { id: 'ch-138', number: 138, name: 'Clifford the Big Red Dog', year: '2019', rating: 'TV-Y', color: '#451a1d', url: 'https://archive.org/details/CliffordTheBigRedDog2019TVSeries', desc: 'Emily Elizabeth and her giant red pup Clifford explore Birdwell Island with big-hearted curiosity.' },
+      { id: 'ch-139', number: 139, name: 'Peg + Cat', year: '2013', rating: 'TV-Y', color: '#23364d', url: 'https://archive.org/details/PPCTVSeries', desc: 'Spirited girl Peg and her sidekick Cat use math and problem-solving to tackle totally awesome challenges.' },
+      { id: 'ch-140', number: 140, name: "Daniel Tiger's Neighborhood", year: '2012', rating: 'TV-Y', color: '#3b2616', url: 'https://archive.org/details/014.-daniel-tigers-neighborhood-thank-you-grandpere-tiger-neighborhood-thank-you-day-kuat', desc: 'Four-year-old Daniel Tiger shares everyday social-emotional lessons in the Neighborhood of Make-Believe.' },
+      { id: 'ch-141', number: 141, name: "Rosie's Rules", year: '2022', rating: 'TV-Y', color: '#3d1c34', url: 'https://archive.org/details/rosies-rules-the-complete-first-season', desc: 'Five-year-old Rosie Fuentes discovers how the world works with her bilingual family in Texas.' },
+      { id: 'ch-142', number: 142, name: 'The Tom & Jerry Show', year: '1975', rating: 'TV-G', color: '#272a3d', url: 'https://archive.org/details/the-tom-jerry-show-epds', desc: 'Classic cat-and-mouse slapstick chases and comedic adventures with Tom and Jerry.' },
+      { id: 'ch-143', number: 143, name: 'The Snoopy Show', year: '2021', rating: 'TV-G', color: '#1b3047', url: 'https://archive.org/details/the-snoopy-show-season-1-apple-tv', desc: 'The world’s most iconic beagle Snoopy takes flight with Woodstock, Charlie Brown, and the Peanuts gang.' },
+      { id: 'ch-144', number: 144, name: 'WordGirl', year: '2007', rating: 'TV-Y7', color: '#3c1b29', url: 'https://archive.org/details/wordgirl-complete-series_1080p_480p', desc: 'Superpowered vocabulary hero WordGirl and Captain Huggy Face defend Fair City with the power of words.' },
+      { id: 'ch-145', number: 145, name: 'Pokémon: Adventures in the Orange Islands', year: '1999', rating: 'TV-Y7', color: '#173647', url: 'https://archive.org/details/pokemon-adventures-in-the-orange-islands-the-complete-series-1999', desc: 'Ash, Misty, and Tracey island-hop across the tropical Orange Archipelago in pursuit of the Orange League Trophy.' },
+      { id: 'ch-146', number: 146, name: 'Rafi the Wishing Wizard', year: '2022', rating: 'TV-Y', color: '#261e47', url: 'https://archive.org/details/RafiTWW', desc: 'Young wizard-in-training Rafi conjures magical mishaps and heartfelt lessons.' },
+      { id: 'ch-147', number: 147, name: 'Richie Rich & Scooby-Doo Show', year: '1980', rating: 'TV-G', color: '#292145', url: 'https://archive.org/details/the-richie-rich-scooby-doo-show-ep-1', desc: 'Double-feature Saturday morning fun pairing the world’s richest kid with Scooby, Scrappy, and Shaggy.' },
+      { id: 'ch-148', number: 148, name: 'Tom and Jerry Kids Show', year: '1990', rating: 'TV-Y', color: '#2c223e', url: 'https://archive.org/details/tom-and-jerry-kids-show-the-complete-first-season-2xdvdiso', desc: 'Pint-sized versions of Tom and Jerry alongside Droopy, Dripple, and Spike & Tyke.' },
+      { id: 'ch-201', number: 201, name: 'Disney Movies 1', year: '1937-Present', rating: 'G / PG', isMovieChannel: true, color: '#16284c', url: 'https://archive.org/details/walt-disney-animation-studios-1937-present_202502', desc: '24/7 Walt Disney Animation Studios feature presentation (1937–Present).' },
+      { id: 'ch-202', number: 202, name: 'Disney Movies 2', year: '1937-Present', rating: 'G / PG', isMovieChannel: true, color: '#1a2e54', url: 'https://archive.org/details/walt-disney-animation-studios-1937-present_202502', desc: '24/7 Walt Disney Animation Studios feature presentation (1937–Present).' },
+      { id: 'ch-203', number: 203, name: 'Disney Movies 3', year: '1937-Present', rating: 'G / PG', isMovieChannel: true, color: '#1e345c', url: 'https://archive.org/details/walt-disney-animation-studios-1937-present_202502', desc: '24/7 Walt Disney Animation Studios feature presentation (1937–Present).' },
+      { id: 'ch-204', number: 204, name: 'Disney Movies 4', year: '1937-Present', rating: 'G / PG', isMovieChannel: true, color: '#223a64', url: 'https://archive.org/details/walt-disney-animation-studios-1937-present_202502', desc: '24/7 Walt Disney Animation Studios feature presentation (1937–Present).' },
+      { id: 'ch-205', number: 205, name: 'Disney Movies 5', year: '1937-Present', rating: 'G / PG', isMovieChannel: true, color: '#26406c', url: 'https://archive.org/details/walt-disney-animation-studios-1937-present_202502', desc: '24/7 Walt Disney Animation Studios feature presentation (1937–Present).' },
+      { id: 'ch-206', number: 206, name: 'Curious George Films', year: '2006-2021', rating: 'G', isCuriousGeorgeChannel: true, color: '#3b2c12', url: 'https://archive.org/details/curious-george-cape-ahoy-2021', desc: 'Feature-length animated movie adventures starring Curious George and the Man with the Yellow Hat.' },
+      { id: 'ch-207', number: 207, name: 'KPop Demon Hunters', year: '2025', rating: 'PG', isKpopChannel: true, color: '#3b153c', url: 'https://archive.org/details/kpop-demon-hunters-2025-1080p-nf-web-dl-dd5.1-atmos-h264-play-web-sub-viet', desc: '24/7 non-stop loop of KPop Demon Hunters (2025).' }
     ];
 
     function loadChannels() {
       try {
-        const saved = JSON.parse(localStorage.getItem('toons_channels_v4') || 'null');
+        const saved = JSON.parse(localStorage.getItem('toons_channels_v5') || 'null');
         if (Array.isArray(saved) && saved.length > 0) return saved;
       } catch (e) {}
       return DEFAULT_CHANNELS.slice();
@@ -885,7 +898,7 @@
 
     function saveChannels() {
       try {
-        localStorage.setItem('toons_channels_v4', JSON.stringify(channels));
+        localStorage.setItem('toons_channels_v5', JSON.stringify(channels));
       } catch (e) {}
     }
 
@@ -930,46 +943,46 @@
         return wrap(`<text x="120" y="42" text-anchor="middle" fill="#93c5fd" stroke="#1e3a8a" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="32" letter-spacing="2">BLUEY</text><path d="M98 50 Q144 58 174 38" fill="none" stroke="#93c5fd" stroke-width="4.5" stroke-linecap="round"/>`);
       }
       if (id === 'ch-102') {
-        return wrap(`<text x="120" y="34" text-anchor="middle" fill="#f472b6" stroke="#831843" stroke-width="3" paint-order="stroke" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="25">Barbie</text><text x="120" y="53" text-anchor="middle" fill="#fbcfe8" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10" letter-spacing="2">DREAMHOUSE</text>`);
+        return wrap(`<text x="120" y="34" text-anchor="middle" fill="#34d399" stroke="#064e3b" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="22">VIDA THE VET</text><text x="120" y="52" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10" letter-spacing="2">SWEETWOOD CLINIC</text>`);
       }
       if (id === 'ch-103') {
-        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#facc15" stroke="#991b1b" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17">MICKEY MOUSE</text><text x="120" y="51" text-anchor="middle" fill="#f87171" stroke="#000" stroke-width="2.5" paint-order="stroke" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13" letter-spacing="1.5">CLUBHOUSE</text>`);
-      }
-      if (id === 'ch-104') {
-        return wrap(`<text x="120" y="35" text-anchor="middle" fill="#e9d5ff" stroke="#581c87" stroke-width="3.5" paint-order="stroke" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26">Sofia</text><text x="120" y="53" text-anchor="middle" fill="#facc15" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="3">THE FIRST</text>`);
-      }
-      if (id === 'ch-105') {
-        return wrap(`<text x="120" y="30" text-anchor="middle" fill="#6ee7b7" stroke="#064e3b" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="16">BEN &amp; HOLLY'S</text><text x="120" y="50" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10.5" letter-spacing="1.2">LITTLE KINGDOM</text>`);
-      }
-      if (id === 'ch-106') {
-        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#f9a8d4" stroke="#9d174d" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="24">Peppa Pig</text>`);
-      }
-      if (id === 'ch-107') {
-        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#facc15" stroke="#b91c1c" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="19">LEGO</text><text x="120" y="51" text-anchor="middle" fill="#e879f9" stroke="#3b0764" stroke-width="2.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17" letter-spacing="2">FRIENDS</text>`);
-      }
-      if (id === 'ch-108') {
-        return wrap(`<text x="120" y="43" text-anchor="middle" fill="#38bdf8" stroke="#082f49" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="30" letter-spacing="3">HILDA</text>`);
-      }
-      if (id === 'ch-109') {
-        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#ef4444" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Georgia, serif" font-weight="700" font-size="15" letter-spacing="1.2">STRANGER THINGS</text><text x="120" y="50" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">TALES FROM '85</text>`);
-      }
-      if (id === 'ch-110') {
         return wrap(`<text x="120" y="42" text-anchor="middle" fill="#60a5fa" stroke="#1e3a8a" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="20" letter-spacing="1.2">ACTION PACK</text>`);
       }
-      if (id === 'ch-111') {
+      if (id === 'ch-104') {
         return wrap(`<text x="120" y="30" text-anchor="middle" fill="#38bdf8" stroke="#0c4a6e" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="20">PJ MASKS</text><text x="120" y="50" text-anchor="middle" fill="#facc15" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10.5" letter-spacing="1.8">POWER HEROES</text>`);
       }
+      if (id === 'ch-105') {
+        return wrap(`<text x="120" y="34" text-anchor="middle" fill="#f472b6" stroke="#831843" stroke-width="3" paint-order="stroke" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="25">Barbie</text><text x="120" y="53" text-anchor="middle" fill="#fbcfe8" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10" letter-spacing="2">DREAMHOUSE</text>`);
+      }
+      if (id === 'ch-106') {
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#facc15" stroke="#991b1b" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17">MICKEY MOUSE</text><text x="120" y="51" text-anchor="middle" fill="#f87171" stroke="#000" stroke-width="2.5" paint-order="stroke" font-family="JetBrains Mono, monospace" font-weight="700" font-size="13" letter-spacing="1.5">CLUBHOUSE</text>`);
+      }
+      if (id === 'ch-107') {
+        return wrap(`<text x="120" y="35" text-anchor="middle" fill="#e9d5ff" stroke="#581c87" stroke-width="3.5" paint-order="stroke" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26">Sofia</text><text x="120" y="53" text-anchor="middle" fill="#facc15" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="3">THE FIRST</text>`);
+      }
+      if (id === 'ch-108') {
+        return wrap(`<text x="120" y="30" text-anchor="middle" fill="#6ee7b7" stroke="#064e3b" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="16">BEN &amp; HOLLY'S</text><text x="120" y="50" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10.5" letter-spacing="1.2">LITTLE KINGDOM</text>`);
+      }
+      if (id === 'ch-109') {
+        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#f9a8d4" stroke="#9d174d" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="24">Peppa Pig</text>`);
+      }
+      if (id === 'ch-110') {
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#facc15" stroke="#b91c1c" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="19">LEGO</text><text x="120" y="51" text-anchor="middle" fill="#e879f9" stroke="#3b0764" stroke-width="2.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17" letter-spacing="2">FRIENDS</text>`);
+      }
+      if (id === 'ch-111') {
+        return wrap(`<text x="120" y="43" text-anchor="middle" fill="#38bdf8" stroke="#082f49" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="30" letter-spacing="3">HILDA</text>`);
+      }
       if (id === 'ch-112') {
-        return wrap(`<text x="120" y="32" text-anchor="middle" fill="#fb923c" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="22">GARFIELD</text><text x="120" y="51" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">&amp; FRIENDS</text>`);
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#ef4444" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Georgia, serif" font-weight="700" font-size="15" letter-spacing="1.2">STRANGER THINGS</text><text x="120" y="50" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">TALES FROM '85</text>`);
       }
       if (id === 'ch-113') {
-        return wrap(`<text x="120" y="30" text-anchor="middle" fill="#f59e0b" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="18.5">JACKIE CHAN</text><text x="120" y="50" text-anchor="middle" fill="#fef08a" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">ADVENTURES</text>`);
+        return wrap(`<text x="120" y="32" text-anchor="middle" fill="#fb923c" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="22">GARFIELD</text><text x="120" y="51" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">&amp; FRIENDS</text>`);
       }
       if (id === 'ch-114') {
-        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#fde047" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="16">THE MAGIC</text><text x="120" y="51" text-anchor="middle" fill="#fb923c" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17">SCHOOL BUS</text>`);
+        return wrap(`<text x="120" y="30" text-anchor="middle" fill="#f59e0b" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="18.5">JACKIE CHAN</text><text x="120" y="50" text-anchor="middle" fill="#fef08a" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">ADVENTURES</text>`);
       }
       if (id === 'ch-115') {
-        return wrap(`<text x="120" y="32" text-anchor="middle" fill="#34d399" stroke="#064e3b" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="20">VIDA THE VET</text><text x="120" y="51" text-anchor="middle" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">ASK VIDA!</text>`);
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#fde047" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="16">THE MAGIC</text><text x="120" y="51" text-anchor="middle" fill="#fb923c" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17">SCHOOL BUS</text>`);
       }
       if (id === 'ch-116') {
         return wrap(`<text x="120" y="28" text-anchor="middle" fill="#a3e635" stroke="#090d16" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="20">DEXTER'S</text><text x="120" y="52" text-anchor="middle" fill="#090d16" stroke="#a3e635" stroke-width="4.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="19">LABORATORY</text>`);
@@ -1034,6 +1047,45 @@
       if (id === 'ch-136') {
         return wrap(`<text x="120" y="34" text-anchor="middle" fill="#fde047" stroke="#581c87" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="25">SHE-RA</text><text x="120" y="52" text-anchor="middle" fill="#e9d5ff" font-family="JetBrains Mono, monospace" font-weight="700" font-size="8.5" letter-spacing="1.2">PRINCESSES OF POWER</text>`);
       }
+      if (id === 'ch-137') {
+        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#facc15" stroke="#b91c1c" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="23" letter-spacing="1">DUCKTALES</text>`);
+      }
+      if (id === 'ch-138') {
+        return wrap(`<text x="120" y="33" text-anchor="middle" fill="#ef4444" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="22">CLIFFORD</text><text x="120" y="51" text-anchor="middle" fill="#fca5a5" font-family="JetBrains Mono, monospace" font-weight="700" font-size="9.5" letter-spacing="1.5">THE BIG RED DOG</text>`);
+      }
+      if (id === 'ch-139') {
+        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#38bdf8" stroke="#0f172a" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="24">PEG + CAT</text>`);
+      }
+      if (id === 'ch-140') {
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#fb923c" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="18">DANIEL TIGER'S</text><text x="120" y="50" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10.5" letter-spacing="1.5">NEIGHBORHOOD</text>`);
+      }
+      if (id === 'ch-141') {
+        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#f472b6" stroke="#500724" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="21">ROSIE'S RULES</text>`);
+      }
+      if (id === 'ch-142') {
+        return wrap(`<text x="120" y="31" text-anchor="middle" fill="#facc15" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="19">TOM &amp; JERRY</text><text x="120" y="51" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2">SHOW (1975)</text>`);
+      }
+      if (id === 'ch-143') {
+        return wrap(`<text x="120" y="28" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10" letter-spacing="2.5">THE</text><text x="120" y="51" text-anchor="middle" fill="#ffffff" stroke="#1e3a8a" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="21">SNOOPY SHOW</text>`);
+      }
+      if (id === 'ch-144') {
+        return wrap(`<text x="120" y="42" text-anchor="middle" fill="#facc15" stroke="#be123c" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="24" letter-spacing="1">WORDGIRL</text>`);
+      }
+      if (id === 'ch-145') {
+        return wrap(`<text x="120" y="32" text-anchor="middle" fill="#facc15" stroke="#1d4ed8" stroke-width="4" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="23">POKÉMON</text><text x="120" y="51" text-anchor="middle" fill="#fb923c" font-family="JetBrains Mono, monospace" font-weight="700" font-size="9.5" letter-spacing="1.4">ORANGE ISLANDS</text>`);
+      }
+      if (id === 'ch-146') {
+        return wrap(`<text x="120" y="31" text-anchor="middle" fill="#c084fc" stroke="#2e1065" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="23">RAFI</text><text x="120" y="50" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="9" letter-spacing="1.2">THE WISHING WIZARD</text>`);
+      }
+      if (id === 'ch-147') {
+        return wrap(`<text x="120" y="29" text-anchor="middle" fill="#4ade80" stroke="#000" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="18">RICHIE RICH</text><text x="120" y="50" text-anchor="middle" fill="#facc15" font-family="JetBrains Mono, monospace" font-weight="700" font-size="10.5" letter-spacing="1.2">&amp; SCOOBY-DOO</text>`);
+      }
+      if (id === 'ch-148') {
+        return wrap(`<text x="120" y="31" text-anchor="middle" fill="#f87171" stroke="#000" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="18.5">TOM &amp; JERRY</text><text x="120" y="51" text-anchor="middle" fill="#fde047" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11.5" letter-spacing="2.2">KIDS SHOW</text>`);
+      }
+      if (ch.isCuriousGeorgeChannel) {
+        return wrap(`<text x="120" y="31" text-anchor="middle" fill="#facc15" stroke="#451a03" stroke-width="3.5" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="17">CURIOUS GEORGE</text><text x="120" y="51" text-anchor="middle" fill="#fef08a" font-family="JetBrains Mono, monospace" font-weight="700" font-size="11" letter-spacing="2.5">FILMS</text>`);
+      }
       if (ch.isKpopChannel) {
         return wrap(`<text x="120" y="30" text-anchor="middle" fill="#f472b6" stroke="#4a044e" stroke-width="3" paint-order="stroke" font-family="Syne, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5">KPOP</text><text x="120" y="51" text-anchor="middle" fill="#38bdf8" stroke="#082f49" stroke-width="2.5" paint-order="stroke" font-family="JetBrains Mono, monospace" font-weight="700" font-size="12" letter-spacing="1.5">DEMON HUNTERS</text>`);
       }
@@ -1093,7 +1145,7 @@
     async function resolveDisneyMoviesPool() {
       if (sharedDisneyPoolPromise) return sharedDisneyPoolPromise;
       sharedDisneyPoolPromise = (async () => {
-        const id = 'disney_202105';
+        const id = 'walt-disney-animation-studios-1937-present_202502';
         const items = [];
         try {
           const res = await fetch(`https://archive.org/metadata/${id}`);
@@ -1263,9 +1315,13 @@
       const ep = currentPlaylist[currentEpisodeIndex] || { title: ch.name, url: ch.url, duration: 1320 };
       const nextEp = currentPlaylist[(currentEpisodeIndex + 1) % currentPlaylist.length] || ep;
 
-      const isFeature = ch.isMovieChannel || ch.isKpopChannel;
+      const isFeature = ch.isMovieChannel || ch.isKpopChannel || ch.isCuriousGeorgeChannel;
       const displayMainTitle = isFeature ? cleanMovieTitle(ep.title) : ch.name;
-      const displaySubTitle = ch.isKpopChannel ? '24/7 Special Loop • Feature Movie' : (ch.isMovieChannel ? 'Feature Presentation' : ep.title);
+      const displaySubTitle = ch.isKpopChannel
+        ? '24/7 Special Loop • Feature Movie'
+        : (ch.isCuriousGeorgeChannel
+            ? 'Curious George Feature Film'
+            : (ch.isMovieChannel ? 'Walt Disney Feature Presentation' : ep.title));
 
       document.getElementById('meta-show-title').textContent = displayMainTitle;
       document.getElementById('meta-episode-title').textContent = displaySubTitle;
@@ -1529,7 +1585,7 @@
 
       rowsEl.innerHTML = channels.map((ch, idx) => {
         const isActive = idx === activeChannelIndex;
-        const isFeature = ch.isMovieChannel || ch.isKpopChannel;
+        const isFeature = ch.isMovieChannel || ch.isKpopChannel || ch.isCuriousGeorgeChannel;
         const cached = playlistCache[ch.id] || [];
         const slots = cached.length > 0
           ? cached.slice(0, 6)
@@ -1580,13 +1636,13 @@
     }
 
     async function prefetchAllChannelSchedules() {
-      // Prioritize Disney Movies & KPop Demon Hunters channels first so movie titles appear immediately in the EPG
-      const movieChs = channels.filter(c => c.isMovieChannel || c.isKpopChannel);
+      // Prioritize Disney Movies, Curious George Films & KPop Demon Hunters channels first so movie titles appear immediately in the EPG
+      const movieChs = channels.filter(c => c.isMovieChannel || c.isKpopChannel || c.isCuriousGeorgeChannel);
       for (const ch of movieChs) {
         await fetchChannelPlaylist(ch);
         renderEPG();
       }
-      const showChs = channels.filter(c => !c.isMovieChannel && !c.isKpopChannel);
+      const showChs = channels.filter(c => !c.isMovieChannel && !c.isKpopChannel && !c.isCuriousGeorgeChannel);
       for (const ch of showChs) {
         await fetchChannelPlaylist(ch);
         renderEPG();
@@ -1617,7 +1673,7 @@
     function renderOnDemandHub() {
       const strip = document.getElementById('od-channels-strip');
       if (!strip) return;
-      strip.innerHTML = channels.filter(c => !c.isMovieChannel && !c.isKpopChannel).map((ch) => {
+      strip.innerHTML = channels.filter(c => !c.isMovieChannel && !c.isKpopChannel && !c.isCuriousGeorgeChannel).map((ch) => {
         const realIdx = channels.indexOf(ch);
         return `
         <button onclick="openOnDemandShow(${realIdx})" class="rounded-xl bg-[#111522] hover:bg-[#181e30] border border-white/10 p-3 flex flex-col items-center gap-2 cursor-pointer transition">
@@ -1632,10 +1688,13 @@
       if (!grid) return;
       const query = (document.getElementById('movie-search-input')?.value || '').trim().toLowerCase();
       const pool = await resolveDisneyMoviesPool();
+      const cgCh = channels.find(c => c.isCuriousGeorgeChannel);
+      const cgList = cgCh ? await fetchChannelPlaylist(cgCh) : [];
       const kpopCh = channels.find(c => c.isKpopChannel);
       const kpopList = kpopCh ? await fetchChannelPlaylist(kpopCh) : [];
       const combined = [
         ...(kpopList[0] ? [{ ...kpopList[0], isKpopSpecial: true }] : []),
+        ...cgList.map((item, cgIdx) => ({ ...item, isCuriousGeorgeSpecial: true, cgIdx })),
         ...pool
       ];
       const movieChIdx = channels.findIndex(c => c.isMovieChannel);
@@ -1643,13 +1702,17 @@
       const filtered = combined.filter(m => cleanMovieTitle(m.title).toLowerCase().includes(query));
       grid.innerHTML = filtered.map((m, idx) => {
         const title = cleanMovieTitle(m.title);
-        const logoCh = m.isKpopSpecial ? kpopCh : (channels[movieChIdx] || { id: 'ch-201', name: 'Disney Movies 1', isMovieChannel: true });
+        const logoCh = m.isKpopSpecial
+          ? kpopCh
+          : (m.isCuriousGeorgeSpecial
+              ? cgCh
+              : (channels[movieChIdx] || { id: 'ch-201', name: 'Disney Movies 1', isMovieChannel: true }));
         return `
           <div class="rounded-2xl bg-gradient-to-b from-[#17213a] to-[#0d111c] border border-white/10 p-3.5 flex flex-col justify-between gap-3">
             <div class="space-y-2">
               <div class="flex justify-between font-mono-tv text-[9px] text-slate-300">
                 <span class="px-1.5 py-0.5 rounded bg-black/40">HD</span>
-                <span class="px-1.5 py-0.5 rounded bg-black/40">${m.isKpopSpecial ? 'PG' : 'G / PG'}</span>
+                <span class="px-1.5 py-0.5 rounded bg-black/40">${m.isKpopSpecial ? 'PG' : (m.isCuriousGeorgeSpecial ? 'G' : 'G / PG')}</span>
               </div>
               <div class="h-12 w-full flex items-center justify-center overflow-hidden">
                 ${getShowLogoSVG(logoCh)}
@@ -1666,10 +1729,13 @@
 
     async function playMovieOnDemand(combinedIndex) {
       const pool = await resolveDisneyMoviesPool();
+      const cgCh = channels.find(c => c.isCuriousGeorgeChannel);
+      const cgList = cgCh ? await fetchChannelPlaylist(cgCh) : [];
       const kpopCh = channels.find(c => c.isKpopChannel);
       const kpopList = kpopCh ? await fetchChannelPlaylist(kpopCh) : [];
       const combined = [
         ...(kpopList[0] ? [{ ...kpopList[0], isKpopSpecial: true }] : []),
+        ...cgList.map((item, cgIdx) => ({ ...item, isCuriousGeorgeSpecial: true, cgIdx })),
         ...pool
       ];
       const movie = combined[combinedIndex];
@@ -1678,6 +1744,12 @@
         const kpopIdx = channels.indexOf(kpopCh);
         switchBottomTab('livetv');
         tuneToChannel(kpopIdx, false, 0);
+        return;
+      }
+      if (movie.isCuriousGeorgeSpecial && cgCh) {
+        const cgChIdx = channels.indexOf(cgCh);
+        switchBottomTab('livetv');
+        tuneToChannel(cgChIdx, false, movie.cgIdx || 0);
         return;
       }
       const movieChIdx = Math.max(0, channels.findIndex(c => c.isMovieChannel));
